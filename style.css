@@ -1,0 +1,56 @@
+h1 {
+  color: rgb(255, 255, 255);
+  font-size: 40px;
+}
+
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+footer {
+    text-align: center;
+}
+
+.carte {
+  background-color: #f2f2f2;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 0;
+  flex: 1;
+}
+
+.prioritaire {
+  font-weight: bold;
+  color: red;
+}
+
+.copyright {
+  font-size: 12px;
+  color: #666;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+@media (max-width: 700px) {
+  main {
+    flex-direction: column;
+    padding: 0 15px;
+  }
+}
+
