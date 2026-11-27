@@ -54,3 +54,11 @@ main {
   }
 }
 
+body.mode-sombre {
+  background-color: #1e1e1e;
+  color: #eeeeee;
+}
+.mode-sombre .carte {
+  background-color: #2d2d2d;
+  border-color: #444444;
+}
